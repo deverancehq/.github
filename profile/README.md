@@ -28,4 +28,4 @@ Ideas, bug reports and contributions are welcome. Open an issue in the relevant 
 
 ---
 
-<sub><b>deverance</b> <i>(n.)</i> The act of breaking away from established constraints to attain autonomy and establish a new order.</sub>
+<sub><b>deverance</b> <i>(n.)</i> The act of developing an alternative path beyond established conventions, guided by autonomy, coherence, and continuous refinement.</sub>
