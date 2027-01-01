@@ -9,11 +9,9 @@
 
 <p align="center"><a href="https://deverance.com">deverance.com</a></p>
 
-<p align="center">
-  <a href="https://github.com/deverancehq/.github/raw/HEAD/assets/film.mp4"><img src="https://raw.githubusercontent.com/deverancehq/.github/HEAD/assets/film.jpg" alt="Watch the Deverance film, 91 seconds with sound" width="720"></a>
-</p>
+https://github.com/user-attachments/assets/8692869f-89ec-4830-aaf7-ae5e6b4448c7
 
-<p align="center"><sub><a href="https://github.com/deverancehq/.github/raw/HEAD/assets/film.mp4">Watch the film</a> · <a href="https://github.com/deverancehq/.github/blob/HEAD/assets/film-credits.md">Credits</a></sub></p>
+<p align="center"><sub><a href="https://github.com/deverancehq/.github/blob/HEAD/assets/film-credits.md">Credits</a></sub></p>
 
 ---
 
